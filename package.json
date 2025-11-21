@@ -1,0 +1,25 @@
+{
+  "name": "wptravel-theme",
+  "version": "1.0.0",
+  "description": "Modern WordPress travel blog theme with Tailwind CSS",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --watch",
+    "build": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --minify",
+    "build:critical": "node scripts/generate-critical-css.js"
+  },
+  "keywords": [
+    "wordpress",
+    "theme",
+    "travel",
+    "blog",
+    "tailwind"
+  ],
+  "author": "Claude AI",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.10",
+    "@tailwindcss/aspect-ratio": "^0.4.2"
+  }
+}

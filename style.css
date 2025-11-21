@@ -1,0 +1,20 @@
+/*
+Theme Name: WP Travel Blog
+Theme URI: https://github.com/tootranmmo/wptravel
+Author: Claude AI
+Author URI: https://github.com/tootranmmo
+Description: Modern WordPress travel blog theme with enterprise-level SEO, Tailwind CSS 3.4+, dark mode, accessibility (WCAG 2.1 AA), and performance optimizations. Features include Schema.org markup, WebP images, lazy loading, 5-star rating system, and Wikipedia-style layout without featured images.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wptravel
+Tags: blog, travel, accessibility-ready, custom-menu, featured-images, footer-widgets, sticky-post, theme-options, threaded-comments, translation-ready, dark-mode, seo-ready
+
+This theme, like WordPress, is licensed under the GPL.
+*/
+
+/* Critical CSS will be inlined in header.php */
+/* Main styles are compiled from Tailwind CSS */
